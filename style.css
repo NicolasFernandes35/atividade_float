@@ -1,0 +1,112 @@
+*{
+    box-sizing: border-box;
+    background-color: rgb(16, 21, 36);
+}
+html, body{
+    height: 100%;
+    width: 1200px;
+    margin: 0px;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    text-align: center;
+    padding: 30px;
+    background-color: rgb(8, 65, 94);
+    
+
+}
+h1{
+    color:white;
+    background-color: rgb(8, 65, 94);
+}
+img{
+    border-radius: 10px;
+    box-shadow: 1px 1px 4px black;
+}
+.galeria::after{
+   content:"";
+   clear: both;
+   display: table;
+   width:800px;
+   margin-right: 10px;
+   
+
+}
+.container1{
+   float: left;
+   width: 160px;
+   padding: 5px;
+   gap:5px;
+   border-radius: 10px;
+   margin-left: 180px;
+   
+}
+.galeria img:hover{
+    transform: scale(1.025);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    overflow:scroll;
+}
+#image4{
+    clear: left;
+   
+   
+}
+nav{
+    background-color:   rgb(214, 107, 20);
+    padding: 30px 60px 300px 0px;
+    border-radius: 0px;
+    margin: 0px;
+    width: 160px;
+    position:absolute;
+    top: 155px;
+    left: 5px;    
+    height: 100%;
+    
+}
+p{
+    text-align: justify;
+    margin-left: 180px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    overflow: auto;
+    height: 100px;
+}
+ul, li, a{
+    background-color: rgba(214, 107, 20, 0.7);
+    list-style: none;
+    text-align: left;
+
+}
+footer{
+    text-align: center;
+    padding: 5px;
+    background-color: rgb(8, 65, 94);
+    color: white;
+    position:;
+    bottom:0px;
+    width: 100%;
+    border-radius: 0px;
+    flex: 8;
+}
+h3{
+    text-align: center;
+    padding: 3px;
+    background-color: rgb(8, 65, 94);
+    color: white;
+}
+.texto{
+    background-color: white;
+    overflow: auto;
+}
+
+    
+
+
+

@@ -1,0 +1,7 @@
+const imagens = ["image1.jpg", "image2.jpg", "image3.jpg", "image4.jpg", "image5.jpg", "image6.jpg", "image7.jpg", "image8.jpg", "image9.jpg", "image10.jpg","image11.jpg"];
+let indiceAtual = 0;
+function TrocarImagem() {
+    let indiceAtual = Math.floor(Math.random() * 11);
+    document.getElementById('img-1').src = imagens[indiceAtual];
+    
+}
